@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marwadi University - Education for Better Future</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #1a237e;
+            --secondary-color: #ffc107;
+            --accent-color: #e53935;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+        
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 1.8rem;
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(26, 35, 126, 0.8), rgba(26, 35, 126, 0.9)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80') no-repeat center center;
+            background-size: cover;
+            color: white;
+            padding: 120px 0;
+            text-align: center;
+        }
+        
+        .section-title {
+            color: var(--primary-color);
+            position: relative;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary-color);
+        }
+        
+        .card {
+            border: none;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+            margin-bottom: 20px;
+            height: 100%;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .card-header {
+            background-color: var(--primary-color);
+            color: white;
+            font-weight: bold;
+        }
+        
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        
+        .gallery-item img {
+            transition: transform 0.5s;
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .recruiter-logo {
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 10px 0;
+            padding: 10px;
+            background: white;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .recruiter-logo img {
+            max-height: 60px;
+            max-width: 140px;
+            filter: grayscale(100%);
+            transition: filter 0.3s;
+        }
+        
+        .recruiter-logo:hover img {
+            filter: grayscale(0%);
+        }
+        
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 40px 0 20px;
+        }
+        
+        .footer-links a {
+            color: #ddd;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 8px;
+        }
+        
+        .footer-links a:hover {
+            color: var(--secondary-color);
+        }
+        
+        .social-icons a {
+            color: white;
+            font-size: 1.5rem;
+            margin-right: 15px;
+        }
+        
+        .social-icons a:hover {
+            color: var(--secondary-color);
+        }
+        
+        .back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: var(--primary-color);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            opacity: 0.7;
+            transition: opacity 0.3s;
+            z-index: 1000;
+        }
+        
+        .back-to-top:hover {
+            opacity: 1;
+            color: white;
+        }
+        
+        .stats-counter {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 60px 0;
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .program-card {
+            border-left: 4px solid var(--primary-color);
+        }
+        
+        .program-card:hover {
+            border-left-color: var(--secondary-color);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-graduation-cap me-2"></i>Marwadi University
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#vision">Vision & Mission</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pso">PSOs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#courses">Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#recruiters">Recruiters</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-warning text-dark ms-2" href="#contact">Apply Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-4">Education for a Better Future</h1>
+            <p class="lead mb-4">Marwadi University is committed to providing quality education and fostering innovation, research, and holistic development.</p>
+            <a href="#courses" class="btn btn-warning btn-lg me-2">Explore Programs</a>
+            <a href="#contact" class="btn btn-outline-light btn-lg">Apply Now</a>
+        </div>
+    </section>
+
+    <!-- Stats Counter -->
+    <section class="stats-counter">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stat-number">15,000+</div>
+                    <p>Students</p>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stat-number">250+</div>
+                    <p>Faculty Members</p>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stat-number">75+</div>
+                    <p>Programs</p>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stat-number">500+</div>
+                    <p>Recruiters</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission Section -->
+    <section id="vision" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Vision & Mission</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header text-center">
+                            <i class="fas fa-eye me-2"></i>Our Vision
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">To be a globally recognized institution of higher learning, committed to academic excellence, innovation, research, and social responsibility, nurturing future leaders and professionals.</p>
+                            <p class="card-text">We envision creating an ecosystem that fosters intellectual growth, critical thinking, and ethical values, preparing students to excel in a dynamic global environment.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header text-center">
+                            <i class="fas fa-bullseye me-2"></i>Our Mission
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">To provide quality education through innovative teaching methodologies and state-of-the-art infrastructure.</li>
+                                <li class="list-group-item">To foster research, innovation, and entrepreneurship among students and faculty.</li>
+                                <li class="list-group-item">To develop industry-academia partnerships for enhanced learning and placement opportunities.</li>
+                                <li class="list-group-item">To inculcate ethical values, social responsibility, and leadership qualities in students.</li>
+                                <li class="list-group-item">To promote interdisciplinary learning and global perspectives.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Specific Outcomes Section -->
+    <section id="pso" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Program Specific Outcomes</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 program-card">
+                        <div class="card-header text-center">
+                            Engineering Programs
+                        </div>
+                        <div class="card-body">
+                            <ul>
+                                <li>Apply knowledge of mathematics, science, and engineering fundamentals</li>
+                                <li>Design and conduct experiments, analyze and interpret data</li>
+                                <li>Design systems, components, or processes to meet needs</li>
+                                <li>Function effectively on multidisciplinary teams</li>
+                                <li>Identify, formulate, and solve engineering problems</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 program-card">
+                        <div class="card-header text-center">
+                            Management Programs
+                        </div>
+                        <div class="card-body">
+                            <ul>
+                                <li>Apply management theories and practices to business problems</li>
+                                <li>Analyze global business environment and its impact</li>
+                                <li>Demonstrate leadership and teamwork skills</li>
+                                <li>Communicate effectively in business contexts</li>
+                                <li>Understand ethical and legal responsibilities in organizations</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 program-card">
+                        <div class="card-header text-center">
+                            Computer Applications
+                        </div>
+                        <div class="card-body">
+                            <ul>
+                                <li>Design and develop software solutions for real-world problems</li>
+                                <li>Apply computing knowledge to various domains</li>
+                                <li>Use modern tools and technologies for software development</li>
+                                <li>Work effectively as an individual and in team environments</li>
+                                <li>Communicate technical information effectively</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Offered Section -->
+    <section id="courses" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Courses Offered</h2>
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header text-center bg-primary text-white">
+                            <i class="fas fa-cogs me-2"></i>Engineering & Technology
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">Computer Science & Engineering</li>
+                                <li class="list-group-item">Information Technology</li>
+                                <li class="list-group-item">Electronics & Communication</li>
+                                <li class="list-group-item">Mechanical Engineering</li>
+                                <li class="list-group-item">Civil Engineering</li>
+                                <li class="list-group-item">Electrical Engineering</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header text-center bg-success text-white">
+                            <i class="fas fa-chart-line me-2"></i>Management Studies
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">MBA - Master of Business Administration</li>
+                                <li class="list-group-item">BBA - Bachelor of Business Administration</li>
+                                <li class="list-group-item">PGDM - Post Graduate Diploma in Management</li>
+                                <li class="list-group-item">Executive MBA</li>
+                                <li class="list-group-item">Ph.D. in Management</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header text-center bg-info text-white">
+                            <i class="fas fa-laptop-code me-2"></i>Computer Applications
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">MCA - Master of Computer Applications</li>
+                                <li class="list-group-item">BCA - Bachelor of Computer Applications</li>
+                                <li class="list-group-item">PGDCA - Post Graduate Diploma</li>
+                                <li class="list-group-item">Data Science Specialization</li>
+                                <li class="list-group-item">Artificial Intelligence & Machine Learning</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header text-center bg-warning text-dark">
+                            <i class="fas fa-flask me-2"></i>Science
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">B.Sc. Physics</li>
+                                <li class="list-group-item">B.Sc. Chemistry</li>
+                                <li class="list-group-item">B.Sc. Mathematics</li>
+                                <li class="list-group-item">M.Sc. Biotechnology</li>
+                                <li class="list-group-item">Ph.D. in Sciences</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header text-center bg-danger text-white">
+                            <i class="fas fa-balance-scale me-2"></i>Law
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">B.A. LL.B. (Hons)</li>
+                                <li class="list-group-item">B.B.A. LL.B. (Hons)</li>
+                                <li class="list-group-item">LL.M. - Corporate Law</li>
+                                <li class="list-group-item">LL.M. - Constitutional Law</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header text-center bg-secondary text-white">
+                            <i class="fas fa-graduation-cap me-2"></i>Ph.D. Programs
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">Ph.D. in Engineering</li>
+                                <li class="list-group-item">Ph.D. in Management</li>
+                                <li class="list-group-item">Ph.D. in Sciences</li>
+                                <li class="list-group-item">Ph.D. in Computer Applications</li>
+                                <li class="list-group-item">Ph.D. in Humanities</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Gallery Section -->
+    <section id="gallery" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Image Gallery</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" class="img-fluid" alt="Campus View">
+                        <div class="p-3 bg-light">
+                            <h5>University Campus</h5>
+                            <p class="mb-0">Beautiful campus with state-of-the-art infrastructure</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" class="img-fluid" alt="Laboratory">
+                        <div class="p-3 bg-light">
+                            <h5>Research Laboratories</h5>
+                            <p class="mb-0">Advanced research facilities for innovation</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" class="img-fluid" alt="Classroom">
+                        <div class="p-3 bg-light">
+                            <h5>Modern Classrooms</h5>
+                            <p class="mb-0">Interactive learning environments</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" class="img-fluid" alt="Sports Event">
+                        <div class="p-3 bg-light">
+                            <h5>Annual Sports Meet</h5>
+                            <p class="mb-0">Students participating in various sports events</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" class="img-fluid" alt="Seminar">
+                        <div class="p-3 bg-light">
+                            <h5>International Conference</h5>
+                            <p class="mb-0">Experts sharing knowledge at our annual conference</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" class="img-fluid" alt="Cultural Event">
+                        <div class="p-3 bg-light">
+                            <h5>Cultural Fest</h5>
+                            <p class="mb-0">Students showcasing their talents in cultural activities</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Recruiters Section -->
+    <section id="recruiters" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Our Top Recruiters</h2>
+            <p class="text-center mb-5">Our graduates have been placed in leading national and international companies</p>
+            <div class="row">
+                <div class="col-6 col-md-3 col-lg-2">
+                    <div class="recruiter-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft">
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <div class="recruiter-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon">
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <div class="recruiter-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple">
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <div class="recruiter-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" alt="IBM">
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <div class="recruiter-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" alt="Google">
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <div class="recruiter-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f8/TATA_logo.svg" alt="TATA">
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <div class="recruiter-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/77/Infosys_logo.svg" alt="Infosys">
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <div class="recruiter-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Tata_Consultancy_Services_Logo.svg" alt="TCS">
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <div class="recruiter-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/d/db/Accenture.svg" alt="Accenture">
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <div class="recruiter-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Cognizant_logo_2022.svg" alt="Cognizant">
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <div class="recruiter-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Adobe_Systems_logo.svg" alt="Adobe">
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <div class="recruiter-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Contact Us</h2>
+            <div class="row">
+                <div class="col-md-8 mx-auto">
+                    <div class="card">
+                        <div class="card-header text-center bg-primary text-white">
+                            <h4>Get More Information</h4>
+                        </div>
+                        <div class="card-body">
+                            <form>
+                                <div class="row mb-3">
+                                    <div class="col-md-6">
+                                        <label for="firstName" class="form-label">First Name</label>
+                                        <input type="text" class="form-control" id="firstName" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="lastName" class="form-label">Last Name</label>
+                                        <input type="text" class="form-control" id="lastName" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control" id="phone">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="program" class="form-label">Program of Interest</label>
+                                    <select class="form-select" id="program">
+                                        <option selected>Select a program</option>
+                                        <option>Engineering & Technology</option>
+                                        <option>Management Studies</option>
+                                        <option>Computer Applications</option>
+                                        <option>Science</option>
+                                        <option>Law</option>
+                                        <option>Ph.D. Programs</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea class="form-control" id="message" rows="4"></textarea>
+                                </div>
+                                <div class="d-grid">
+                                    <button type="submit" class="btn btn-primary btn-lg">Submit Inquiry</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h4>Marwadi University</h4>
+                    <p>Education for a Better Future</p>
+                    <p><i class="fas fa-map-marker-alt me-2"></i> Rajkot-Morbi Highway, Gauridad, Rajkot, Gujarat</p>
+                    <p><i class="fas fa-phone me-2"></i> +91 1234 567890</p>
+                    <p><i class="fas fa-envelope me-2"></i> info@marwadiuniversity.ac.in</p>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h5>Quick Links</h5>
+                    <div class="footer-links">
+                        <a href="#home">Home</a>
+                        <a href="#vision">Vision & Mission</a>
+                        <a href="#pso">PSOs</a>
+                        <a href="#courses">Courses</a>
+                        <a href="#gallery">Gallery</a>
+                        <a href="#recruiters">Recruiters</a>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Programs</h5>
+                    <div class="footer-links">
+                        <a href="#courses">Engineering</a>
+                        <a href="#courses">Management</a>
+                        <a href="#courses">Computer Applications</a>
+                        <a href="#courses">Science</a>
+                        <a href="#courses">Law</a>
+                        <a href="#courses">Ph.D. Programs</a>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Connect With Us</h5>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <div class="mt-3">
+                        <p>Subscribe to our newsletter</p>
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Your email">
+                            <button class="btn btn-warning" type="button">Subscribe</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>&copy; 2023 Marwadi University. All Rights Reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-light me-3">Privacy Policy</a>
+                    <a href="#" class="text-light">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Bootstrap JS (for navbar toggle) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
